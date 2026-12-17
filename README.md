@@ -1,9 +1,8 @@
-# Klasifikasi Toksisitas Teks Berbahasa Indonesia dengan Metadata Anotator
+# Klasifikasi Toksisitas Teks Berbahasa Indonesia Menggunakan Model BERT dengan Analisis Metadata Anotator pada Dataset IndoDiscourse
 
-Repository kode untuk skripsi:
+*(Indonesian Text Toxicity Classification Using BERT Models with Annotator Metadata Analysis on the IndoDiscourse Dataset)*
 
-> **Klasifikasi Toksisitas Teks Berbahasa Indonesia Menggunakan Model BERT dengan Analisis Metadata Anotator pada Dataset IndoDiscourse**
-> *(Indonesian Text Toxicity Classification Using BERT Models with Annotator Metadata Analysis on the IndoDiscourse Dataset)*
+Repository kode untuk skripsi ini.
 
 Data Science Program – Teknik Informatika, Universitas Bina Nusantara
 
