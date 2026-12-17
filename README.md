@@ -9,7 +9,7 @@ Data Science Program – Teknik Informatika, Universitas Bina Nusantara
 
 ## 🌐 Demo Web
 
-👉 **[Link repo web](https://github.com/USERNAME/NAMA-REPO-WEB)** <!-- TODO: ganti dengan link repo web -->
+👉 **[Link repo web](https://github.com/HaiKitty13/ToxiLens)** <!-- TODO: ganti dengan link repo web -->
 
 👉 **[Link website](https://LINK-WEBSITE)** <!-- TODO: ganti dengan link web yang sudah di-deploy (hapus baris ini kalau tidak ada) -->
 
