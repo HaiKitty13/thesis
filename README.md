@@ -12,18 +12,30 @@ Data Science Program – Teknik Informatika, Universitas Bina Nusantara
 
 👉 **[Link website](https://LINK-WEBSITE)** <!-- TODO: ganti dengan link web yang sudah di-deploy (hapus baris ini kalau tidak ada) -->
 
-## Ringkasan
+📄 **[Link skripsi / paper](https://LINK-SKRIPSI)** <!-- TODO: ganti dengan link skripsi/paper (hapus baris ini kalau tidak ada) -->
 
-Penilaian apakah sebuah teks "toxic" itu subjektif dan bisa berbeda antar anotator. Penelitian ini:
+## Latar Belakang
 
-1. **Mencari atribut metadata anotator yang paling berpengaruh** terhadap pelabelan toksisitas menggunakan GLMM (ICC, Odds Ratio, dan Wald Test Type III). Hasilnya: **preferensi politik** adalah atribut yang paling konsisten.
-2. **Membandingkan 3 strategi pemodelan** dengan IndoBERTweet dan NusaBERT dalam klasifikasi dua tahap (toxic / tidak toxic, lalu jenis toksisitas):
+Konten toksik seperti hinaan, serangan identitas, dan ancaman banyak beredar di media sosial Indonesia, apalagi menjelang momen politik seperti Pilpres 2024. Jumlahnya terlalu banyak untuk dimoderasi manual, jadi dibutuhkan sistem deteksi otomatis.
+
+Masalahnya, model klasifikasi toksisitas biasanya dilatih dengan satu label hasil **majority vote** dari beberapa anotator. Padahal penilaian toksik atau tidak itu **subjektif** dan dipengaruhi latar belakang penilainya. Perbedaan penilaian antar anotator bukan selalu kesalahan, tapi bisa mencerminkan sudut pandang yang berbeda.
+
+Dataset **IndoDiscourse** (28.477 teks) menyimpan label dari setiap anotator beserta **metadata demografisnya**, sehingga bisa dipakai untuk membangun model yang tidak hanya melihat isi teks, tetapi juga siapa yang menilainya.
+
+## Tujuan
+
+1. Mengidentifikasi **atribut metadata anotator yang paling berpengaruh** terhadap pelabelan toksisitas menggunakan GLMM (ICC, Odds Ratio, dan Wald Test Type III).
+2. Membandingkan model klasifikasi **dua tahap** berbasis BERT (IndoBERTweet dan NusaBERT): tahap 1 biner (toxic / non-toxic), tahap 2 multilabel (jenis toksisitas), dengan 3 strategi input:
    - **Text-only**: hanya teks
    - **Metadata terpilih**: teks + atribut metadata hasil analisis GLMM
    - **Metadata seluruh atribut**: teks + semua atribut metadata anotator
-3. **Mengevaluasi** model dengan uji paired bootstrap, termasuk pada anotator baru yang tidak ikut training, serta membandingkannya dengan LLM (zero-shot).
+3. Mengembangkan **aplikasi web** klasifikasi toksisitas menggunakan model terbaik (lihat bagian Demo Web).
 
-**Hasil utama:** model terbaik adalah **IndoBERTweet + metadata terpilih**, dengan macro F1 **0.77** (klasifikasi toksisitas) dan **0.58** (klasifikasi jenis toksisitas).
+## Hasil Utama
+
+- **Preferensi politik** adalah atribut metadata yang paling konsisten berpengaruh terhadap pelabelan toksisitas.
+- Strategi **metadata seluruh atribut** mendapat skor tertinggi, tapi keunggulannya hilang saat diuji pada anotator baru. Strategi **metadata terpilih** adalah yang paling stabil.
+- Model terbaik: **IndoBERTweet + metadata terpilih**, dengan macro F1 **0.77** (klasifikasi toksisitas) dan **0.58** (klasifikasi jenis toksisitas). Hasil ini lebih baik daripada LLM zero-shot pada klasifikasi toksisitas (0.77 vs 0.72) dan setara pada klasifikasi jenis toksisitas (0.58 vs 0.59).
 
 ## Struktur Folder
 
